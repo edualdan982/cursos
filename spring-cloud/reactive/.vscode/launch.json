@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-ReactiveApplication<reactive>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "edual.reactive.ReactiveApplication",
+            "projectName": "reactive",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
