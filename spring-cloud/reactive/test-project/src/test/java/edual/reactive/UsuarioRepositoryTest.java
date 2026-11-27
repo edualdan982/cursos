@@ -19,7 +19,7 @@ class UsuarioRepositoryTest {
 
     @Test
     void deberiaGuardarYBuscarUsuario() {
-        Usuario nuevo = new Usuario(null, "Ana", "ana@ejemplo.com");
+        Usuario nuevo = new Usuario(null, "Ana", "ana@ejemplo.com", "123456");
 
         StepVerifier.create(repository.save(nuevo))
                 .expectNextMatches(guardado -> guardado.id() != null && guardado.nombre().equals("Ana"))

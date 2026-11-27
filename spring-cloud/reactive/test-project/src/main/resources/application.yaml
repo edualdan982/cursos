@@ -2,6 +2,7 @@ spring:
   application:
     name: reactive
   r2dbc:
+    # Para conectarse por navegador: jdbc:h2:mem:testdb
     url: r2dbc:h2:mem:///testdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
     username: sa
     password:
@@ -11,3 +12,7 @@ spring:
       mode: always
       platform: h2
       schema-locations: classpath:schema.sql
+  h2:
+    console:
+      enabled: true
+      path: /h2-console

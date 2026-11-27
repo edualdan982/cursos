@@ -2,6 +2,7 @@ package edual.reactive;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
@@ -20,5 +21,10 @@ class UsuarioController {
     @GetMapping ("/{id}")
     public Mono<UsuarioDTO> getUsuario(@PathVariable Long id) {
         return service.obtenerPerfil(id);
+    }
+
+    @PostMapping("/cargar-datos")
+    public Mono<Void> cargarDatos() {
+        return service.cargarDatos();
     }
 }
